@@ -26,6 +26,6 @@
     "@playwright/test": "^1.65.1"
   },
   "dependencies": {
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   }
 }
